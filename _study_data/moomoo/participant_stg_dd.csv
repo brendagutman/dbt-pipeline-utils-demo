@@ -1,0 +1,19 @@
+variable_name,variable_description,data_type,enumerated_values,units,min,max,src_variable_name
+study_code,Identifier for the study,string,Example: M00M00,,,,Study Code
+participant_global_id,Unique global identifier for the participant,string,Example: pt-kjn3a3jtnk,,,,Participant Global ID
+participant_external_id,External ID assigned to the participant,string,Example: M00_001,,,,Participant External ID
+family_id,Identifier for the family,string,,,,,Family ID
+family_type,"Type of family relationship (e.g., control-only, proband-only)",string,Control-only; Proband-only,,,,Family Type
+father_id,Identifier for the father,string,,,,,Father ID
+mother_id,Identifier for the mother,string,,,,,Mother ID
+sibling_id,Identifier for a sibling,string,,,,,Sibling ID
+other_family_member_id,Identifier for another family member,string,,,,,Other Family Member ID
+family_relationship,Relationship of the participant to the family,string,Unrelated control; Proband,,,,Family Relationship
+sex,Biological sex of the participant,string,Male; Female,,,,Sex
+race,Race of the participant,string,White; Black or African American; etc.,,,,Race
+ethnicity,Ethnicity of the participant,string,Hispanic or Latino; Unknown,,,,Ethnicity
+down_syndrome_status,Status of Down syndrome for the participant,string,T21,,,,Down Syndrome Status
+age_at_first_patient_engagement,Participant age at the first engagement event,integer,,,,,Age at First Patient Engagement
+first_patient_engagement_event,Type of the first engagement event,string,Enrollment,,,,First Patient Engagement Event
+outcomes_vital_status,Participant's vital status,string,Alive; Unknown or Not Available,,,,Outcomes Vital Status
+age_at_last_vital_status,Participant's age at the last recorded vital status,integer,,,,,Age at Last Vital Status

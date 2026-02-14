@@ -1,0 +1,86 @@
+name: base
+version: 1.0.0
+profile: demo_duckdb
+model-paths:
+- models
+macro-paths:
+- macros
+seed-paths:
+- seeds
+snapshot-paths:
+- snapshots
+clean-targets:
+- target
+- dbt_packages
+vars:
+  target_schema: fallback_schema
+  source_table: include_moomoo_src_condition
+models:
+  +schema: main
+  +materialized: table
+  include_moomoo_src_participants: {}
+  alpha_concept: {}
+  alpha_study_participant_lifespan_stage: {}
+  alpha_doi: {}
+  alpha_study_principal_investigator: {}
+  alpha_doi_external_id: {}
+  alpha_study_program: {}
+  alpha_demographics: {}
+  alpha_study_publication: {}
+  alpha_demographics_external_id: {}
+  alpha_study_research_domain: {}
+  alpha_demographics_race: {}
+  alpha_study_study_design: {}
+  alpha_investigator: {}
+  alpha_subject: {}
+  alpha_investigator_external_id: {}
+  alpha_subjectassertion: {}
+  alpha_publication: {}
+  alpha_subjectassertion_concept: {}
+  alpha_publication_external_id: {}
+  alpha_subjectassertion_external_id: {}
+  alpha_record_external_id: {}
+  alpha_subjectassertion_value_concept: {}
+  alpha_study: {}
+  alpha_subject_external_id: {}
+  alpha_study_clinical_data_source_type: {}
+  alpha_virtualbiorepository: {}
+  alpha_study_contact: {}
+  alpha_virtualbiorepository_contact: {}
+  alpha_study_data_category: {}
+  alpha_virtualbiorepository_external_id: {}
+  alpha_study_external_id: {}
+  alpha_study_funding_source: {}
+  fhir_alpha_concept: {}
+  fhir_alpha_study_participant_lifespan_stage: {}
+  fhir_alpha_doi: {}
+  fhir_alpha_study_principal_investigator: {}
+  fhir_alpha_doi_external_id: {}
+  fhir_alpha_study_program: {}
+  fhir_alpha_demographics: {}
+  fhir_alpha_study_publication: {}
+  fhir_alpha_demographics_external_id: {}
+  fhir_alpha_study_research_domain: {}
+  fhir_alpha_demographics_race: {}
+  fhir_alpha_study_study_design: {}
+  fhir_alpha_investigator: {}
+  fhir_alpha_subject: {}
+  fhir_alpha_investigator_external_id: {}
+  fhir_alpha_subjectassertion: {}
+  fhir_alpha_publication: {}
+  fhir_alpha_subjectassertion_concept: {}
+  fhir_alpha_publication_external_id: {}
+  fhir_alpha_subjectassertion_external_id: {}
+  fhir_alpha_record_external_id: {}
+  fhir_alpha_subjectassertion_value_concept: {}
+  fhir_alpha_study: {}
+  fhir_alpha_subject_external_id: {}
+  fhir_alpha_study_clinical_data_source_type: {}
+  fhir_alpha_virtualbiorepository: {}
+  fhir_alpha_study_contact: {}
+  fhir_alpha_virtualbiorepository_contact: {}
+  fhir_alpha_study_data_category: {}
+  fhir_alpha_virtualbiorepository_external_id: {}
+  fhir_alpha_study_external_id: {}
+  fhir_alpha_study_funding_source: {}
+  include_gregor_synthetic_src_gregor_synthetic_participant_revised07aug2024: {}

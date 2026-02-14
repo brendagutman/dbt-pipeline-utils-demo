@@ -1,0 +1,179 @@
+sources:
+- name: moomoo
+  schema: main
+  tables:
+  - name: participants
+    description: Source table for participants.
+    columns:
+    - name: Study Code
+      description: '{{ doc("participants_study_code") }}'
+    - name: Participant Global ID
+      description: '{{ doc("participants_participant_global_id") }}'
+    - name: Participant External ID
+      description: '{{ doc("participants_participant_external_id") }}'
+    - name: Family ID
+      description: '{{ doc("participants_family_id") }}'
+    - name: Family Type
+      description: '{{ doc("participants_family_type") }}'
+    - name: Father ID
+      description: '{{ doc("participants_father_id") }}'
+    - name: Mother ID
+      description: '{{ doc("participants_mother_id") }}'
+    - name: Sibling ID
+      description: '{{ doc("participants_sibling_id") }}'
+    - name: Other Family Member ID
+      description: '{{ doc("participants_other_family_member_id") }}'
+    - name: Family Relationship
+      description: '{{ doc("participants_family_relationship") }}'
+    - name: Sex
+      description: '{{ doc("participants_sex") }}'
+    - name: Race
+      description: '{{ doc("participants_race") }}'
+    - name: Ethnicity
+      description: '{{ doc("participants_ethnicity") }}'
+    - name: Down Syndrome Status
+      description: '{{ doc("participants_down_syndrome_status") }}'
+    - name: Age at First Patient Engagement
+      description: '{{ doc("participants_age_at_first_patient_engagement") }}'
+    - name: First Patient Engagement Event
+      description: '{{ doc("participants_first_patient_engagement_event") }}'
+    - name: Outcomes Vital Status
+      description: '{{ doc("participants_outcomes_vital_status") }}'
+    - name: Age at Last Vital Status
+      description: '{{ doc("participants_age_at_last_vital_status") }}'
+  - name: condition
+    description: Source table for condition.
+    columns:
+    - name: Study Code
+      description: '{{ doc("condition_study_code") }}'
+    - name: Participant Global ID
+      description: '{{ doc("condition_participant_global_id") }}'
+    - name: Participant External ID
+      description: '{{ doc("condition_participant_external_id") }}'
+    - name: Event ID
+      description: '{{ doc("condition_event_id") }}'
+    - name: Event Type
+      description: '{{ doc("condition_event_type") }}'
+    - name: Condition or Measure Source Text
+      description: '{{ doc("condition_condition_or_measure_source_text") }}'
+    - name: Age at Condition or Measure Observation
+      description: '{{ doc("condition_age_at_condition_or_measure_observation") }}'
+    - name: Condition Interpretation
+      description: '{{ doc("condition_condition_interpretation") }}'
+    - name: Condition Status
+      description: '{{ doc("condition_condition_status") }}'
+    - name: Condition Data Source
+      description: '{{ doc("condition_condition_data_source") }}'
+    - name: HPO Label
+      description: '{{ doc("condition_hpo_label") }}'
+    - name: HPO Code
+      description: '{{ doc("condition_hpo_code") }}'
+    - name: MONDO Label
+      description: '{{ doc("condition_mondo_label") }}'
+    - name: MONDO Code
+      description: '{{ doc("condition_mondo_code") }}'
+    - name: MAXO Label
+      description: '{{ doc("condition_maxo_label") }}'
+    - name: MAXO Code
+      description: '{{ doc("condition_maxo_code") }}'
+    - name: Other Label
+      description: '{{ doc("condition_other_label") }}'
+    - name: Other Code
+      description: '{{ doc("condition_other_code") }}'
+    - name: Measure Value
+      description: '{{ doc("condition_measure_value") }}'
+    - name: Measure Unit
+      description: '{{ doc("condition_measure_unit") }}'
+- name: gregor_synthetic
+  schema: main
+  tables:
+  - name: gregor_synthetic_participant_revised07aug2024
+    description: Source table for gregor_synthetic_participant_revised07aug2024.
+    columns:
+    - name: participant_id
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_participant_id")
+        }}'
+    - name: affected_status
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_affec_78b0c6e9")
+        }}'
+    - name: age_at_enrollment
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_age_a_2228959b")
+        }}'
+    - name: age_at_last_observation
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_age_a_d15a48d2")
+        }}'
+    - name: ancestry_detail
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_ances_d13d792d")
+        }}'
+    - name: consent_code
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_consent_code")
+        }}'
+    - name: family_id
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_family_id")
+        }}'
+    - name: gregor_center
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_gregor_center")
+        }}'
+    - name: internal_project_id
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_inter_13eabc0a")
+        }}'
+    - name: maternal_id
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_maternal_id")
+        }}'
+    - name: missing_variant_case
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_missi_22cf7b31")
+        }}'
+    - name: paternal_id
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_paternal_id")
+        }}'
+    - name: phenotype_description
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_pheno_4e2d3672")
+        }}'
+    - name: pmid_id
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_pmid_id")
+        }}'
+    - name: prior_testing
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_prior_testing")
+        }}'
+    - name: proband_relationship
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_proba_3c1507e5")
+        }}'
+    - name: proband_relationship_detail
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_proba_0089a4bb")
+        }}'
+    - name: reported_ethnicity
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_repor_0c059584")
+        }}'
+    - name: reported_race
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_reported_race")
+        }}'
+    - name: sex
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_sex") }}'
+    - name: sex_detail
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_sex_detail")
+        }}'
+    - name: solve_status
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_solve_status")
+        }}'
+    - name: twin_id
+      description: '{{ doc("gregor_synthetic_participant_revised07aug2024_twin_id")
+        }}'
+  - name: gregor_synthetic_phenotype
+    description: Source table for gregor_synthetic_phenotype.
+    columns:
+    - name: phenotype_id
+      description: '{{ doc("gregor_synthetic_phenotype_phenotype_id") }}'
+    - name: additional_details
+      description: '{{ doc("gregor_synthetic_phenotype_additional_details") }}'
+    - name: additional_modifiers
+      description: '{{ doc("gregor_synthetic_phenotype_additional_modifiers") }}'
+    - name: onset_age_range
+      description: '{{ doc("gregor_synthetic_phenotype_onset_age_range") }}'
+    - name: ontology
+      description: '{{ doc("gregor_synthetic_phenotype_ontology") }}'
+    - name: participant_id
+      description: '{{ doc("gregor_synthetic_phenotype_participant_id") }}'
+    - name: presence
+      description: '{{ doc("gregor_synthetic_phenotype_presence") }}'
+    - name: term_id
+      description: '{{ doc("gregor_synthetic_phenotype_term_id") }}'
