@@ -37,6 +37,11 @@ deactivate
 pip install -r requirements.txt
 ```
 
+3. Windows requirement - Create a tmp directory for the duckdb database.
+```bash
+mkdir C:\tmp
+```
+
 ## Detailed Workflow
 
 ### Step 1: Import Study Data
@@ -103,6 +108,12 @@ To see data flow through our dbt models, replace the select statement in 'dbt_pr
 
 Now when you `show` the downstream tables, they will have the correct data!
 ```bash
+
+dbt run --select include_moomoo_stb_subject;
+dbt run --select alpha_subject --vars '{"source_table": "include_moomoo_stb_subject", "target_schema": "access"}';
+dbt run --select fhir_alpha_subject;
+
+# Review results
 dbt show --select alpha_subject  --vars '{"source_table": "include_moomoo_stb_subject", "target_schema": "access"}'
 dbt show --select fhir_alpha_subject
 
@@ -122,13 +133,17 @@ dbt docs serve
 By running the commands below, you'll repeat steps 1-2 adding a second study to the pipeline `gregor_synthetic`. 
 
 ```bash
-dbt clean
 generate_pipeline -sc '_study_data/gregor_synthetic/_gregor_synthetic_study.yaml' -d '_pipeline_data'
 import_data -sc '_study_data/gregor_synthetic/_gregor_synthetic_study.yaml' -d '_pipeline_data'
 ```
 
 ### Step 8: Practice running commands
-Practice 
+dbt run --select include_gregor_synthetic_src_gregor_synthetic_phenotype; 
+dbt run --select include_gregor_synthetic_src_gregor_synthetic_participant_revised07aug2024;
+dbt run --select include_gregor_synthetic_stb_subject;
+dbt run --select alpha_subject --vars '{"source_table": "include_gregor_synthetic_stb_subject", "target_schema": "access"}';
+dbt run --select fhir_alpha_subject;
+
 
 
 ### Development Tools
