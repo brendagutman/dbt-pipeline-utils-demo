@@ -15,7 +15,7 @@ pipeline:
     exp: model
 study:
   study_id: gregor_synthetic
-  project_id: include
+  project_id: anvil
   db_profile: demo_duckdb
   data_dir: _study_data/gregor_synthetic
   
@@ -25,7 +25,7 @@ dbt_project:
     materialized: table
     vars:
       target_schema: "fallback_schema"
-      source_table: "include_moomoo_src_condition"  
+      source_table: "gregor_synthetic_participant_revised07aug2024"  
   int:
     schema: access
     materialized: table
